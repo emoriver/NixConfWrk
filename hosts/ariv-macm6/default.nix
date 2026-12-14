@@ -40,6 +40,7 @@
       "obsidian"
       "shottr"
       "royal-tsx"
+      "gimp"
     ];
     masApps = {
       # "Xcode" = 497799835;
