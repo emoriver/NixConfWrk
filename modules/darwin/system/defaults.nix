@@ -31,15 +31,16 @@
     # parameters = [ ascii (65535 = nessuno) keycode modificatori ]
     # modificatori: cmd 1048576, opt 524288, ctrl 262144, shift 131072 (si sommano)
     CustomUserPreferences."com.apple.symbolichotkeys".AppleSymbolicHotKeys = {
-      # 27 = Evidenzia la finestra successiva: cmd + tasto accanto all'1 (keycode 50 "|\")
+      # 27 = Evidenzia la finestra successiva: cmd + tasto accanto all'1
+      # Tastiera ISO italiana: tasto "\|" accanto all'1 = keycode 10 (il 50 è il tasto "<>" accanto alla Z)
       "27" = {
         enabled = true;
         value = {
           type = "standard";
           parameters = [
-            96
-            50
-            1048576
+            92 # ascii "\"
+            10 # keycode tasto accanto all'1 (ISO)
+            1048576 # cmd
           ];
         };
       };
