@@ -41,6 +41,8 @@
       "shottr"
       "royal-tsx"
       "gimp"
+      "nolight132/tap/sonora"
+      "dbeaver"
     ];
     masApps = {
       # "Xcode" = 497799835;
