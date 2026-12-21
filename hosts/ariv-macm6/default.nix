@@ -42,7 +42,7 @@
       "royal-tsx"
       "gimp"
       "nolight132/tap/sonora"
-      "dbeaver"
+      "dbeaver-community"
     ];
     masApps = {
       # "Xcode" = 497799835;
